@@ -11,7 +11,7 @@ You need your own copy of the original 1995 cartridge, a 2 MB ROM.
    You can also apply supercross_3d_evo_stock.bps with Floating IPS.
 
 What changes
-- Races run at about 20 frames per second. The 1995 cartridge gives 8 to 9.
+- Races run at about 18 frames per second. The 1995 cartridge gives 8 to 9.
 - Keypad 1, on the track: first person or view from behind.
 - Lap, lap time, best lap and speed on the screen.
 - HANDLING in OPTIONS: ORIGINAL keeps the 1995 rules; EASY has calmer
@@ -32,9 +32,8 @@ Where it was tested
 - Played on MiSTer FPGA and run in BigPEmu 1.221.
 - Not tested on an original console or on a flash cartridge.
 - PAL (50 Hz) was only checked in an emulator.
-- The speed was measured on MiSTer FPGA in San Jose and Dallas with a
-  development version. In an emulator, a tight group of riders brings it
-  down to 17 or 18 frames per second.
+- The speed was counted on MiSTer FPGA captures of v1.1 in San Jose: about
+  18 frames per second in races, between 13 and 20 depending on the moment.
 
 ESPAÑOL
 
@@ -46,7 +45,7 @@ Necesitas tu propia copia del cartucho original de 1995, una ROM de 2 MB.
    También puedes aplicar supercross_3d_evo_stock.bps con Floating IPS.
 
 Qué cambia
-- Las carreras van a unos 20 cuadros por segundo. El cartucho de 1995 da
+- Las carreras van a unos 18 cuadros por segundo. El cartucho de 1995 da
   entre 8 y 9.
 - Tecla 1 del teclado numérico, en la pista: primera persona o vista
   desde atrás.
@@ -70,9 +69,8 @@ Dónde se probó
 - Jugado en MiSTer FPGA y ejecutado en BigPEmu 1.221.
 - No se probó en una consola original ni en un cartucho flash.
 - PAL (50 Hz) solo se revisó en un emulador.
-- La velocidad se midió en MiSTer FPGA en San José y Dallas con una versión
-  de desarrollo. En un emulador, un grupo apretado de pilotos la baja a
-  17 o 18 cuadros por segundo.
+- La velocidad se contó en capturas de MiSTer FPGA de la v1.1 en San José:
+  unos 18 cuadros por segundo en carrera, entre 13 y 20 según el momento.
 
 FILES / ARCHIVOS
 
