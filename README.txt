@@ -1,4 +1,4 @@
-SuperCross 3D (EVO v1.0) for the Atari Jaguar, Stock (1993)
+SuperCross 3D (EVO v1.1) for the Atari Jaguar, Stock (1993)
 2026-12-29
 
 ENGLISH
@@ -23,6 +23,10 @@ What changes
   a demo race with more riders.
 - Menus with sounds. B or C choose, A goes back. TITLE SCREEN in the
   pause menu leaves the race.
+
+New in v1.1
+- In first person, the sleeves and the bike have the colors of your rider.
+  To update from v1.0, patch the original ROM again.
 
 Where it was tested
 - Played on MiSTer FPGA and run in BigPEmu 1.221.
@@ -58,6 +62,10 @@ Qué cambia
 - Menús con sonidos. B o C eligen, A vuelve. TITLE SCREEN, en el menú de
   pausa, deja la carrera.
 
+Nuevo en la v1.1
+- En primera persona, las mangas y la moto llevan los colores de tu piloto.
+  Para actualizar desde la v1.0, aplica el parche otra vez a la ROM original.
+
 Dónde se probó
 - Jugado en MiSTer FPGA y ejecutado en BigPEmu 1.221.
 - No se probó en una consola original ni en un cartucho flash.
@@ -72,9 +80,9 @@ Original   SuperCross 3D (World).j64
 CRC32      EC22F572
 SHA-256    c1f1d5e140cb39687ebdd575c701269fbe7d28b0ad4cf3445d239a64cab2f27c
 
-New/Nueva  SuperCross 3D (EVO v1.0).j64
-CRC32      B0E56AA9
-SHA-256    6c81ae6c3631fef81b5b25a2afd4361e0e7cb178df874ff049d0387e9d0b26b8
+New/Nueva  SuperCross 3D (EVO v1.1).j64
+CRC32      3DB94F0A
+SHA-256    d63a22072956323c69074c16917a6202f390308d52b9779854403a8c01477324
 
 CREDITS / CRÉDITOS
 
