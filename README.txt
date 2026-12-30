@@ -1,5 +1,5 @@
-SuperCross 3D (EVO v1.1) for the Atari Jaguar, Stock (1993)
-2026-12-29
+SuperCross 3D (EVO v1.2) for the Atari Jaguar, Stock (1993)
+2026-12-30
 
 ENGLISH
 
@@ -11,8 +11,9 @@ You need your own copy of the original 1995 cartridge, a 2 MB ROM.
    You can also apply supercross_3d_evo_stock.bps with Floating IPS.
 
 What changes
-- Races run at about 18 frames per second. The 1995 cartridge gives 8 to 9.
-- Keypad 1, on the track: first person or view from behind.
+- Races run at about 18 to 19 frames per second (up to 20 in practice and open
+  stretches). The 1995 cartridge gives 8 to 9.
+- Keypad 1, on the track: redesigned first person view or view from behind.
 - Lap, lap time, best lap and speed on the screen.
 - HANDLING in OPTIONS: ORIGINAL keeps the 1995 rules; EASY has calmer
   steering and fewer falls. Inside corners forgive a little more in both.
@@ -24,16 +25,24 @@ What changes
 - Menus with sounds. B or C choose, A goes back. TITLE SCREEN in the
   pause menu leaves the race.
 
-New in v1.1
-- In first person, the sleeves and the bike have the colors of your rider.
-  To update from v1.0, patch the original ROM again.
+New in v1.2
+- Faster rendering in dense packs: 32-bit rider unpacker with per-row
+  opaque span clipping, cropped half-res dust clouds, GPU interrupt sleep
+  for the 68000, and DRAM pre-copy (~+0.9 to +1.3 fps with rivals on screen).
+- Redesigned first person view: sculpted motocross handlebar, gloves, arms
+  and front fender (all recolored to your rider's team), lower natural eye
+  height, instant 14-degree banked horizon with diagonal blue sky, 32-degree
+  leaning bars, and live terrain suspension bounce (whoops, jumps, landings
+  and dirt chatter).
+  To update from v1.0 or v1.1, patch the original ROM again.
 
 Where it was tested
-- Played on MiSTer FPGA and run in BigPEmu 1.221.
+- Played on MiSTer FPGA and run in BigPEmu 1.221 and JagLab.
 - Not tested on an original console or on a flash cartridge.
 - PAL (50 Hz) was only checked in an emulator.
-- The speed was counted on MiSTer FPGA captures of v1.1 in San Jose: about
-  18 frames per second in races, between 13 and 20 depending on the moment.
+- The speed was counted on MiSTer FPGA captures of v1.2 in San Jose and
+  Tampa: about 18 to 19 frames per second in races (80 to 85% of frames at
+  20 fps, up to 20 in practice; single seconds 13 to 20).
 
 ESPAÑOL
 
@@ -45,10 +54,10 @@ Necesitas tu propia copia del cartucho original de 1995, una ROM de 2 MB.
    También puedes aplicar supercross_3d_evo_stock.bps con Floating IPS.
 
 Qué cambia
-- Las carreras van a unos 18 cuadros por segundo. El cartucho de 1995 da
-  entre 8 y 9.
-- Tecla 1 del teclado numérico, en la pista: primera persona o vista
-  desde atrás.
+- Las carreras van a unos 18 a 19 cuadros por segundo (hasta 20 en práctica y
+  tramos despejados). El cartucho de 1995 da entre 8 y 9.
+- Tecla 1 del teclado numérico, en la pista: vista en primera persona
+  rediseñada o vista desde atrás.
 - Vuelta, tiempo, mejor vuelta y velocidad en pantalla.
 - HANDLING, en OPTIONS: ORIGINAL conserva las reglas de 1995; EASY tiene un
   giro más suave y menos caídas. En los dos, las esquinas interiores
@@ -61,16 +70,23 @@ Qué cambia
 - Menús con sonidos. B o C eligen, A vuelve. TITLE SCREEN, en el menú de
   pausa, deja la carrera.
 
-Nuevo en la v1.1
-- En primera persona, las mangas y la moto llevan los colores de tu piloto.
-  Para actualizar desde la v1.0, aplica el parche otra vez a la ROM original.
+Nuevo en la v1.2
+- Más rendimiento en pelotón con rivales en pantalla: descompresor 32-bit
+  con recorte por fila de píxeles opacos, polvo optimizado, espera del 68000
+  por interrupción de GPU y precopia en DRAM (+0,9 a +1,3 fps con rivales).
+- Vista en primera persona rediseñada: nuevo manubrio, guantes, brazos y
+  guardabarros delantero (con los colores de tu equipo), altura de ojos más
+  natural, inclinación inmediata en curvas con cielo diagonal y respuesta
+  dinámica de suspensión al terreno (baches, saltos, aterrizajes y tierra).
+  Para actualizar desde v1.0 o v1.1, aplica el parche otra vez a la ROM original.
 
 Dónde se probó
-- Jugado en MiSTer FPGA y ejecutado en BigPEmu 1.221.
+- Jugado en MiSTer FPGA y ejecutado en BigPEmu 1.221 y JagLab.
 - No se probó en una consola original ni en un cartucho flash.
 - PAL (50 Hz) solo se revisó en un emulador.
-- La velocidad se contó en capturas de MiSTer FPGA de la v1.1 en San José:
-  unos 18 cuadros por segundo en carrera, entre 13 y 20 según el momento.
+- La velocidad se contó en capturas de MiSTer FPGA de la v1.2 en San José y
+  Tampa: unos 18 a 19 cuadros por segundo en carrera (80 a 85 % de los
+  cuadros a 20 fps, hasta 20 en práctica; segundos sueltos de 13 a 20).
 
 FILES / ARCHIVOS
 
@@ -78,9 +94,9 @@ Original   SuperCross 3D (World).j64
 CRC32      EC22F572
 SHA-256    c1f1d5e140cb39687ebdd575c701269fbe7d28b0ad4cf3445d239a64cab2f27c
 
-New/Nueva  SuperCross 3D (EVO v1.1).j64
-CRC32      3DB94F0A
-SHA-256    d63a22072956323c69074c16917a6202f390308d52b9779854403a8c01477324
+New/Nueva  SuperCross 3D (EVO v1.2).j64
+CRC32      E6457490
+SHA-256    a5dbf3339cbefe02094b4a3b3ea90048f06eaa685d6ae796e3889822d7a9ba72
 
 CREDITS / CRÉDITOS
 
