@@ -1,4 +1,4 @@
-SuperCross 3D (EVO v1.2.1) for the Atari Jaguar, Stock (1993)
+SuperCross 3D (EVO v1.2.2) for the Atari Jaguar, Stock (1993)
 2026-12-30
 
 ENGLISH
@@ -25,21 +25,28 @@ What changes
 - Menus with sounds. B or C choose, A goes back. TITLE SCREEN in the
   pause menu leaves the race.
 
-New in v1.2.1
-- Signed with Atari's official 10-block RSA-519 + MD5 boot header ($0000..$028A)
-  so real Atari Jaguar consoles with flash cartridges (such as GameDrive) pass
-  the retail Boot ROM check at the Atari logo instead of hitting the red screen.
+New in v1.2.2
+- Full Skunkboard and GameDrive real-hardware compatibility: moved all 6,165
+  bytes of patch routines out of the 8 KB cartridge header area ($040C..$1FFF
+  is now 100% empty $FF) so Skunkboard's BIOS area ($800000..$801FFF, skipped
+  by jcp) is never touched. On Skunkboard, flash as a 6 MB ROM with:
+  jcp -f -6 "SuperCross 3D (EVO v1.2.2).j64"
+- Keeps the v1.2.1 official 10-block Atari RSA-519 + MD5 boot header
+  ($0000..$028A) so real consoles with GameDrive pass the retail Boot ROM
+  check at the Atari logo instead of hitting the red screen.
 - Includes everything from v1.2: faster rendering in dense packs (~+0.9 to
   +1.3 fps with rivals on screen) and the redesigned first person view
   (sculpted MX handlebar/gloves/arms/fender, lower eye height, instant
   14-degree banked horizon with diagonal sky, 32-degree leaning bars, and live
   terrain suspension bounce).
-  To update from v1.0, v1.1 or v1.2, patch the original ROM again.
+  To update from v1.0, v1.1, v1.2 or v1.2.1, patch the original ROM again.
 
 Where it was tested
 - Played on MiSTer FPGA and run in BigPEmu 1.221 and JagLab.
-- Boot header verified against the retail 1993 Atari Jaguar Boot ROM; not yet
-  tested on a physical 1993 console or flash cartridge by the author.
+- Boot header verified against the retail 1993 Atari Jaguar Boot ROM and
+  verified with $0000..$03FF and $040C..$1FFF wiped (Skunkboard BIOS layout,
+  zero reads in $80040C..$801FFF); not yet tested on a physical 1993 console,
+  GameDrive or Skunkboard by the author.
 - PAL (50 Hz) was only checked in an emulator.
 - The speed was counted on MiSTer FPGA captures of v1.2 in San Jose and
   Tampa: about 18 to 19 frames per second in races (80 to 85% of frames at
@@ -71,21 +78,27 @@ Qué cambia
 - Menús con sonidos. B o C eligen, A vuelve. TITLE SCREEN, en el menú de
   pausa, deja la carrera.
 
-Nuevo en la v1.2.1
-- Firmada con la cabecera oficial Atari RSA-519 + MD5 de 10 bloques
-  ($0000..$028A) para que las Atari Jaguar reales con cartucho flash (como
-  GameDrive) superen la verificación del Boot ROM en el logo de Atari en lugar
-  de mostrar pantalla roja.
+Nuevo en la v1.2.2
+- Compatibilidad completa en hardware real para Skunkboard y GameDrive: se
+  movieron los 6.165 bytes de código del parche fuera del área de cabecera de
+  8 KB ($040C..$1FFF queda 100 % en $FF) para no interferir con la BIOS de
+  Skunkboard ($800000..$801FFF, omitida por jcp). En Skunkboard, flashear en
+  modo 6 MB con: jcp -f -6 "SuperCross 3D (EVO v1.2.2).j64"
+- Mantiene la cabecera oficial Atari RSA-519 + MD5 de 10 bloques de la v1.2.1
+  ($0000..$028A) para que las Atari Jaguar reales con GameDrive superen la
+  verificación del Boot ROM en el logo de Atari sin pantalla roja.
 - Incluye todo lo de la v1.2: más rendimiento en pelotón (+0,9 a +1,3 fps con
   rivales) y vista en primera persona rediseñada (nuevo manubrio, guantes,
   brazos y guardabarros, altura más natural, inclinación inmediata con cielo
   diagonal y respuesta dinámica de suspensión al terreno).
-  Para actualizar desde v1.0, v1.1 o v1.2, aplica el parche otra vez a la ROM original.
+  Para actualizar desde v1.0, v1.1, v1.2 o v1.2.1, aplica el parche otra vez a la ROM original.
 
 Dónde se probó
 - Jugado en MiSTer FPGA y ejecutado en BigPEmu 1.221 y JagLab.
-- Cabecera de arranque verificada contra el Boot ROM retail de 1993; aún no
-  probada por el autor en una consola física de 1993 ni en un cartucho flash.
+- Cabecera de arranque verificada contra el Boot ROM retail de 1993 y con
+  $0000..$03FF y $040C..$1FFF sobrescritos (simulación de BIOS de Skunkboard,
+  cero lecturas en $80040C..$801FFF); aún no probada por el autor en consola
+  física, GameDrive ni Skunkboard.
 - PAL (50 Hz) solo se revisó en un emulador.
 - La velocidad se contó en capturas de MiSTer FPGA de la v1.2 en San José y
   Tampa: unos 18 a 19 cuadros por segundo en carrera (80 a 85 % de los
@@ -97,9 +110,9 @@ Original   SuperCross 3D (World).j64
 CRC32      EC22F572
 SHA-256    c1f1d5e140cb39687ebdd575c701269fbe7d28b0ad4cf3445d239a64cab2f27c
 
-New/Nueva  SuperCross 3D (EVO v1.2.1).j64
-CRC32      706DB9E5
-SHA-256    22e643c88f283a238f18e649072085b4c20e56aa550492c5cfbd735d99dbc404
+New/Nueva  SuperCross 3D (EVO v1.2.2).j64
+CRC32      B0BFFE00
+SHA-256    7068546436bc3869382e47d9c04dae608b87131ad03b6379ae393b718931c7ef
 
 CREDITS / CRÉDITOS
 
