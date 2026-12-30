@@ -1,4 +1,4 @@
-SuperCross 3D (EVO v1.2) for the Atari Jaguar, Stock (1993)
+SuperCross 3D (EVO v1.2.1) for the Atari Jaguar, Stock (1993)
 2026-12-30
 
 ENGLISH
@@ -25,20 +25,21 @@ What changes
 - Menus with sounds. B or C choose, A goes back. TITLE SCREEN in the
   pause menu leaves the race.
 
-New in v1.2
-- Faster rendering in dense packs: 32-bit rider unpacker with per-row
-  opaque span clipping, cropped half-res dust clouds, GPU interrupt sleep
-  for the 68000, and DRAM pre-copy (~+0.9 to +1.3 fps with rivals on screen).
-- Redesigned first person view: sculpted motocross handlebar, gloves, arms
-  and front fender (all recolored to your rider's team), lower natural eye
-  height, instant 14-degree banked horizon with diagonal blue sky, 32-degree
-  leaning bars, and live terrain suspension bounce (whoops, jumps, landings
-  and dirt chatter).
-  To update from v1.0 or v1.1, patch the original ROM again.
+New in v1.2.1
+- Signed with Atari's official 10-block RSA-519 + MD5 boot header ($0000..$028A)
+  so real Atari Jaguar consoles with flash cartridges (such as GameDrive) pass
+  the retail Boot ROM check at the Atari logo instead of hitting the red screen.
+- Includes everything from v1.2: faster rendering in dense packs (~+0.9 to
+  +1.3 fps with rivals on screen) and the redesigned first person view
+  (sculpted MX handlebar/gloves/arms/fender, lower eye height, instant
+  14-degree banked horizon with diagonal sky, 32-degree leaning bars, and live
+  terrain suspension bounce).
+  To update from v1.0, v1.1 or v1.2, patch the original ROM again.
 
 Where it was tested
 - Played on MiSTer FPGA and run in BigPEmu 1.221 and JagLab.
-- Not tested on an original console or on a flash cartridge.
+- Boot header verified against the retail 1993 Atari Jaguar Boot ROM; not yet
+  tested on a physical 1993 console or flash cartridge by the author.
 - PAL (50 Hz) was only checked in an emulator.
 - The speed was counted on MiSTer FPGA captures of v1.2 in San Jose and
   Tampa: about 18 to 19 frames per second in races (80 to 85% of frames at
@@ -70,19 +71,21 @@ Qué cambia
 - Menús con sonidos. B o C eligen, A vuelve. TITLE SCREEN, en el menú de
   pausa, deja la carrera.
 
-Nuevo en la v1.2
-- Más rendimiento en pelotón con rivales en pantalla: descompresor 32-bit
-  con recorte por fila de píxeles opacos, polvo optimizado, espera del 68000
-  por interrupción de GPU y precopia en DRAM (+0,9 a +1,3 fps con rivales).
-- Vista en primera persona rediseñada: nuevo manubrio, guantes, brazos y
-  guardabarros delantero (con los colores de tu equipo), altura de ojos más
-  natural, inclinación inmediata en curvas con cielo diagonal y respuesta
-  dinámica de suspensión al terreno (baches, saltos, aterrizajes y tierra).
-  Para actualizar desde v1.0 o v1.1, aplica el parche otra vez a la ROM original.
+Nuevo en la v1.2.1
+- Firmada con la cabecera oficial Atari RSA-519 + MD5 de 10 bloques
+  ($0000..$028A) para que las Atari Jaguar reales con cartucho flash (como
+  GameDrive) superen la verificación del Boot ROM en el logo de Atari en lugar
+  de mostrar pantalla roja.
+- Incluye todo lo de la v1.2: más rendimiento en pelotón (+0,9 a +1,3 fps con
+  rivales) y vista en primera persona rediseñada (nuevo manubrio, guantes,
+  brazos y guardabarros, altura más natural, inclinación inmediata con cielo
+  diagonal y respuesta dinámica de suspensión al terreno).
+  Para actualizar desde v1.0, v1.1 o v1.2, aplica el parche otra vez a la ROM original.
 
 Dónde se probó
 - Jugado en MiSTer FPGA y ejecutado en BigPEmu 1.221 y JagLab.
-- No se probó en una consola original ni en un cartucho flash.
+- Cabecera de arranque verificada contra el Boot ROM retail de 1993; aún no
+  probada por el autor en una consola física de 1993 ni en un cartucho flash.
 - PAL (50 Hz) solo se revisó en un emulador.
 - La velocidad se contó en capturas de MiSTer FPGA de la v1.2 en San José y
   Tampa: unos 18 a 19 cuadros por segundo en carrera (80 a 85 % de los
@@ -94,9 +97,9 @@ Original   SuperCross 3D (World).j64
 CRC32      EC22F572
 SHA-256    c1f1d5e140cb39687ebdd575c701269fbe7d28b0ad4cf3445d239a64cab2f27c
 
-New/Nueva  SuperCross 3D (EVO v1.2).j64
-CRC32      E6457490
-SHA-256    a5dbf3339cbefe02094b4a3b3ea90048f06eaa685d6ae796e3889822d7a9ba72
+New/Nueva  SuperCross 3D (EVO v1.2.1).j64
+CRC32      706DB9E5
+SHA-256    22e643c88f283a238f18e649072085b4c20e56aa550492c5cfbd735d99dbc404
 
 CREDITS / CRÉDITOS
 

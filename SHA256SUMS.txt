@@ -1,10 +1,10 @@
-# SuperCross 3D (EVO v1.2), 2026-12-30
+# SuperCross 3D (EVO v1.2.1), 2026-12-30
 #
 # Your ROM, not included:
 #   c1f1d5e140cb39687ebdd575c701269fbe7d28b0ad4cf3445d239a64cab2f27c  SuperCross 3D (World).j64
 # The ROM that you get:
-#   a5dbf3339cbefe02094b4a3b3ea90048f06eaa685d6ae796e3889822d7a9ba72  SuperCross 3D (EVO v1.2).j64
+#   22e643c88f283a238f18e649072085b4c20e56aa550492c5cfbd735d99dbc404  SuperCross 3D (EVO v1.2.1).j64
 #
-d854c53e79e54dd62ed65ad17eb2b45c213071527193156b848d33727d4ff575  supercross_3d_evo_stock.bps
-619cd896d1d0312a511658f717332367f697842d7df64b54b2d7466f4c9f2a73  index.html
-62e59a77dfe89e68e5d7f97b0e2c8071ee016a9340c17a0199cc3cbfbc727537  README.txt
+d42e7d03acba283eda63ec852cc4c74ef9cb2f1e6c5f8a88afc45044f3121bf9  supercross_3d_evo_stock.bps
+3d2f8d5813129993e98b9f2747baa9cee69766b4184dfa79107720bfdc34ffc3  index.html
+aa0cda1fe6cc014eb1315d8560d3a1b8193483c3494c90a9ae45c7edaafdcf7d  README.txt
